@@ -19,6 +19,7 @@ J'aime coder, comprendre comment les choses marchent et apprendre en construisan
 | Projet | C'est quoi ? | Avec |
 |---|---|---|
 | **[nexora-finance](https://github.com/kaz4dev/nexora-finance)** | Un centre de contrôle financier privé à installer chez soi : budget, crypto, marchés en direct et bot en simulation | TypeScript, Python |
+| **[myos-crimson](https://github.com/kaz4dev/myos-crimson)** | Un bureau Linux complet aux couleurs bordeaux, basé sur Arch Linux et Hyprland | QML, Bash, C, C# |
 | **[yuza-tools](https://github.com/kaz4dev/yuza-tools)** | Un outil en ligne de commande : infos sur une adresse IP, messages par webhook, identifiant matériel | Python |
 
 <div align="center">
