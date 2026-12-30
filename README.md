@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="kaz, just a chill guy who likes coding">
+<img src="assets/banner.svg" width="100%" alt="kaz : cybersecurity student, AppSec et reverse engineering. Une ville de nuit sous la lune, un personnage sur un toit avec son ordinateur et un chat">
 
 ### Salut, moi c'est kaz 👋
 
