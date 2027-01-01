@@ -11,16 +11,16 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/web-security-still.webp">
-    <img src="./assets/web-security.webp" width="275" height="200" alt="Web security: a shield with a padlock." />
-  </picture>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/reverse-engineering-still.webp">
-    <img src="./assets/reverse-engineering.webp" width="275" height="200" alt="Reverse engineering: a memory dump under a magnifying glass." />
-  </picture>
-  <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/development-still.webp">
     <img src="./assets/development.webp" width="275" height="200" alt="Development: a terminal window with a code symbol." />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cybersecurity-still.webp">
+    <img src="./assets/cybersecurity.webp" width="275" height="200" alt="Cybersecurity: a shield with a padlock." />
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ai-models-still.webp">
+    <img src="./assets/ai-models.webp" width="275" height="200" alt="AI and models: a small neural network." />
   </picture>
 </p>
 
