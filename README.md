@@ -27,7 +27,7 @@
 <h3 align="center"><samp>~/projects/vulntrack</samp></h3>
 
 <p align="center">
-  <a href="https://github.com/kaz4dev/vulntrack">
+  <a href="https://github.com/kazuiix/vulntrack">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/vulntrack-card-still.webp">
     <img src="./assets/vulntrack-card.webp" width="830" alt="VulnTrack, a vulnerability tracker built, attacked and hardened in 6 levels. Python, Flask, SQLite, pytest. 184 tests, 2 of 6 levels done, SQL written by hand. Next: auditing it with Burp Suite and OWASP ZAP." />
@@ -47,13 +47,13 @@
 <h3 align="center"><samp>~/projects</samp></h3>
 
 <p align="center">
-  <a href="https://github.com/kaz4dev/nexora-finance">
+  <a href="https://github.com/kazuiix/nexora-finance">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nexora-card-still.webp">
     <img src="./assets/nexora-card.webp" width="410" alt="nexora-finance: a self-hosted finance dashboard with budget, crypto, live markets and a paper-trading bot. TypeScript, Next.js, FastAPI." />
   </picture>
   </a>
-  <a href="https://github.com/kaz4dev/myos-crimson">
+  <a href="https://github.com/kazuiix/myos-crimson">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/myos-card-still.webp">
     <img src="./assets/myos-card.webp" width="410" alt="myos-crimson: a complete Linux desktop in crimson tones, with a Windows installer. Arch, Hyprland, QML." />
