@@ -7,7 +7,7 @@
 
 <p align="center"><em>Build it, break it, then make it hold.</em></p>
 
-<h2 align="center">✦ What I work on ✦</h2>
+<h3 align="center"><samp>~/work</samp></h3>
 
 <p align="center">
   <picture>
@@ -24,33 +24,48 @@
   </picture>
 </p>
 
-<h2 align="center">✦ Selected project ✦</h2>
-
-### [VulnTrack](https://github.com/kaz4dev/vulntrack) · Vulnerability tracker
-
-`Python` · `Flask` · `SQLite` · `pytest`
-
-I'm building VulnTrack in six levels to learn web security from both sides. It tracks machines and their vulnerabilities, with admin and read-only accounts. The SQL is written by hand, so I can see exactly where an injection would get in. So far it checks roles on every route, re-encodes every uploaded image and runs 184 tests. Next, I audit it myself with Burp Suite and OWASP ZAP, then fix each flaw I find and lock it down with a test.
-
-<h2 align="center">✦ Learning path ✦</h2>
+<h3 align="center"><samp>~/projects/vulntrack</samp></h3>
 
 <p align="center">
-  ✓ CRUD with hand-written SQL &nbsp;·&nbsp; ✓ accounts, roles and sessions<br />
-  ○ audit with Burp Suite and OWASP ZAP &nbsp;·&nbsp; ○ fixes, each locked by a test<br />
-  ○ Docker and a GitHub Actions pipeline &nbsp;·&nbsp; ○ logs, alerts and brute-force detection
+  <a href="https://github.com/kaz4dev/vulntrack">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/vulntrack-card-still.webp">
+    <img src="./assets/vulntrack-card.webp" width="830" alt="VulnTrack, a vulnerability tracker built, attacked and hardened in 6 levels. Python, Flask, SQLite, pytest. 184 tests, 2 of 6 levels done, SQL written by hand. Next: auditing it with Burp Suite and OWASP ZAP." />
+  </picture>
+  </a>
 </p>
 
-<h2 align="center">✦ Other projects ✦</h2>
+<h3 align="center"><samp>~/roadmap</samp></h3>
 
 <p align="center">
-  <a href="https://github.com/kaz4dev/nexora-finance"><strong>nexora-finance</strong></a> · a self-hosted finance dashboard: budget, crypto, live markets and a paper-trading bot<br />
-  <a href="https://github.com/kaz4dev/myos-crimson"><strong>myos-crimson</strong></a> · a complete Arch Linux and Hyprland desktop in crimson tones
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/roadmap-still.webp">
+    <img src="./assets/roadmap.webp" width="830" alt="VulnTrack roadmap: 1 CRUD with hand-written SQL, done. 2 accounts, roles and sessions, done. 3 audit with Burp and ZAP, next. 4 fixes with a test per flaw. 5 deploy with Docker and CI. 6 detection with logs and alerts." />
+  </picture>
 </p>
 
-<h2 align="center">✦ Behind the handle ✦</h2>
+<h3 align="center"><samp>~/projects</samp></h3>
 
 <p align="center">
-  I'm <strong>kaz</strong>, a cybersecurity student in France.<br />
-  I learn best by building something, then trying to break it: a login form, an image upload, a compiled binary.<br />
-  Still just a chill guy who likes coding.
+  <a href="https://github.com/kaz4dev/nexora-finance">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nexora-card-still.webp">
+    <img src="./assets/nexora-card.webp" width="410" alt="nexora-finance: a self-hosted finance dashboard with budget, crypto, live markets and a paper-trading bot. TypeScript, Next.js, FastAPI." />
+  </picture>
+  </a>
+  <a href="https://github.com/kaz4dev/myos-crimson">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/myos-card-still.webp">
+    <img src="./assets/myos-card.webp" width="410" alt="myos-crimson: a complete Linux desktop in crimson tones, with a Windows installer. Arch, Hyprland, QML." />
+  </picture>
+  </a>
+</p>
+
+<h3 align="center"><samp>whoami</samp></h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/whoami-still.webp">
+    <img src="./assets/whoami.webp" width="830" alt="Terminal: kaz, cybersecurity student in France. Interests: web security, reverse engineering, AI. Now: learning Burp Suite for VulnTrack level 3. Mode: chill." />
+  </picture>
 </p>
